@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amit Enterprises</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #007BFF, #00c6ff);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.btn {
+    background: green;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Section */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Services */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #f4f4f4;
+    margin: 10px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Form */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+/* Contact */
+.contact {
+    background: #222;
+    color: white;
+    padding: 30px;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Amit Enterprises</h1>
+    <p>Waterproofing & Coating Specialists</p>
+</header>
+
+<div class="hero">
+    <h1>Complete Waterproofing Solutions</h1>
+    <p>Protect Your Home & Building</p>
+    <a href="tel:9844705729" class="btn">📞 Call Now</a>
+</div>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">Waterproofing</div>
+        <div class="card">APP Membrane</div>
+        <div class="card">Damp Proofing</div>
+        <div class="card">Mastic Flooring</div>
+        <div class="card">Protective Coating</div>
+    </div>
+</section>
+
+<section>
+    <h2>Our Work (Gallery)</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1597008305116-1f63c8b4c9f7">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+        <img src="https://images.unsplash.com/photo-1590650046871-92c887180603">
+    </div>
+</section>
+
+<section>
+    <h2>Send Enquiry</h2>
+    <form onsubmit="sendWhatsApp(); return false;">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Your Phone" required>
+        <textarea id="message" placeholder="Your Requirement"></textarea>
+        <button class="btn">Submit</button>
+    </form>
+</section>
+
+<section>
+    <h2>Our Location</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=Marathahalli,Bangalore&output=embed"
+        width="100%" height="300" style="border:0;">
+    </iframe>
+</section>
+
+<div class="contact">
+    <h2>Contact Us</h2>
+    <p><b>Phone:</b> 9844705729</p>
+    <p><b>Address:</b> Deepa Nursing Home, Marathahalli, Bengaluru - 560037</p>
+
+    <a href="https://wa.me/919844705729" class="btn">💬 WhatsApp</a>
+</div>
+
+<footer>
+    <p>© 2026 Amit Enterprises | All Rights Reserved</p>
+</footer>
+
+<script>
+function sendWhatsApp() {
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var message = document.getElementById("message").value;
+
+    var url = "https://wa.me/919844705729?text="
+        + "Name: " + name + "%0a"
+        + "Phone: " + phone + "%0a"
+        + "Work: " + message;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
